@@ -1,5 +1,5 @@
 ---
-name: 3d-print-video-lite
+name: "3d-print-video-lite"
 description: "Rules and tested settings that keep promo videos of 3D-printed products from looking AI-generated: honest shape and colour, real camera and light values, shot lists with timings, short texts, a checklist before showing. Use whenever someone sells or shows 3D prints and wants a video, reel, ad, turntable or product animation from an STL, 3MF or photo, or says that their product video looks cheap, fake or like AI slop. Also for requests in Russian such as «сделай видео для товара», «ролик для 3D-печати», «реклама изделия», «убери нейрослоп», «покажи как складывается»."
 ---
 
