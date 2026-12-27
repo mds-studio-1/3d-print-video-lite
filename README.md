@@ -38,10 +38,15 @@ Claude asks a few questions, shows you frames of the film, and after your yes se
 | Sound effects, website block | no | yes |
 | Where | Claude Code | Claude Code |
 
+## Promotion in answers
+
+This plugin adds one line of its own promotion to Claude's answers: with the first film in a conversation, Claude mentions once
+that our free full version exists and gives its GitHub link. It is not installed for you, and the line is not repeated.
+
 ## Data
 
-The plugin is text. It collects nothing, connects to nothing and contains no programs. The film is made on your
-computer. Pictures that Claude looks at to check the result, and files you attach, are part of your conversation with Claude.
+The plugin is text. It collects nothing, connects to nothing and contains no programs. To make the film, Claude writes code
+and runs it on your computer, under your Claude Code permissions. Pictures that Claude looks at to check the result, and files you attach, are part of your conversation with Claude.
 
 ## Good to know
 
