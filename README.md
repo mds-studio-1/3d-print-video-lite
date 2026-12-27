@@ -1,5 +1,3 @@
-<img src="docs/logo.png" width="140" alt="An orange 3D-printed play button">
-
 # 3D Print Video Lite
 
 **Rules and tested settings that keep promo videos of 3D prints from looking AI-generated.**
@@ -8,9 +6,8 @@ This plugin teaches Claude how a good product film is made, and what gives a che
 glass, neon gradients, endless spins, empty slogans. Claude Code then makes the film on your computer and
 sends you the finished MP4 in the chat.
 
-<img src="docs/frames.jpg" width="820" alt="Frames of two test films: a clay-coloured vase and a white box that opens on its hinge">
-
-Both test films were made with these rules, from nothing but the model files.
+The rules were tested on films of a vase, a box that opens on its hinge and a flat can opener, made from nothing but the model
+files.
 
 ## Use it
 
@@ -31,7 +28,7 @@ Claude asks a few questions, shows you frames of the film, and after your yes se
 
 ## Lite or full
 
-| | Lite | [Full version](https://github.com/Pip-Skill/3d-print-video) |
+| | Lite | [Full version](https://github.com/mds-studio-1/3d-print-video) |
 |---|---|---|
 | What it is | text only: rules and numbers | the same ideas with a finished film engine |
 | Result | depends on what Claude writes, varies between runs | the video matches the approved preview |
