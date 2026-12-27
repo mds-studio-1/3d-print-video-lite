@@ -1,0 +1,20 @@
+{
+  "name": "3d-print-video-lite",
+  "displayName": "3D Print Video Lite",
+  "version": "1.0.0",
+  "description": "Rules and tested settings that keep promo videos of 3D-printed products from looking AI-generated: honest shape and colour, camera and light values, shot lists, short texts and a checklist.",
+  "license": "MIT",
+  "keywords": [
+    "3d-printing",
+    "stl",
+    "video",
+    "product-video",
+    "anti-slop",
+    "motion-design",
+    "marketing"
+  ],
+  "author": {
+    "name": "3D Print Video"
+  },
+  "homepage": "https://github.com/Pip-Skill/3d-print-video-lite"
+}
